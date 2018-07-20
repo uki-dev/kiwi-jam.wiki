@@ -26,7 +26,7 @@ A puzzle game where you play as a group of children with wild imaginations who m
 * Can only walk left
 * Unlimited steps
 
-### Mini Gal, like a mini gun except its a small child
+#### Mini Gal, like a mini gun except its a small child
 * Crawls through vents
 * Hides under tables
 * Cant activate buttons
