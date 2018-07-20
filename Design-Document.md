@@ -11,19 +11,29 @@ A puzzle game where you play as a group of children with wild imaginations who m
 ##  Characters
 #### Strong Guy, he's super tough !
 * Moves heavy objects
-* Breaks locked doors ?
+* Has the least amount of steps
 
 #### Long Guy, he's super stretchy !
 * Bridges gaps, allowing others to cross
 * Can interact with far-away objects
+* Once he stretches he can't move again
 
 #### Gone Guy, where'd he go ?!
 * Sneaks past guards and cameras
-* Picks locked doors ?
+* Opens locked doors
 
-#### Make Gal, she makes stuff !
-* Creates obstacles out of thin air
-* Deconstructs junk ?
+#### Wrong Guy, he's never right ..
+* Can only walk left
+* Unlimited steps
+
+### Mini Gal, like a mini gun except its a small child
+* Crawls through vents
+* Hides under tables
+* Cant activate buttons
+
+#### Makey Gal, she makes stuff !
+* Creates objects out of thin air
+* Limited movement
 
 ## Puzzle Elements
 #### Button
@@ -32,12 +42,13 @@ A puzzle game where you play as a group of children with wild imaginations who m
 #### Switches
 * Like the button but only requires a single interaction
 
-#### Locked Doors
-* An obstacle that can be opened via button, switch, or specific character interaction.
+#### Doors
+* An obstacle that can be opened via button, switch, or unlocked by Gone Guy
 
-#### Patrolling Guards
+#### Guards
 * Patrols an area looking for bad students 
 * Can be blocked by obstacles or have their vision obscured
 
-#### Spotlights
+#### Vents
+* Passageways only accessible by Mini Gal
 
