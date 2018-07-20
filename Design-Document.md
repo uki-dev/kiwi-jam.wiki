@@ -9,31 +9,50 @@ A puzzle game where you play as a group of children with wild imaginations who m
 **Enter:** Interaction
 
 ##  Characters
-#### Strong Guy, he's super tough !
-* Moves heavy objects
-* Has the least amount of steps
+#### Strong Guy
+He's super tough !
+```diff
++ Moves heavy objects
+- Very limited movement
+```
 
-#### Long Guy, he's super stretchy !
-* Bridges gaps, allowing others to cross
-* Can interact with far-away objects
-* Once he stretches he can't move again
+#### Long Guy
+He's super stretchy !
+```diff
++ Bridges gaps, allowing others to cross
++ Has the ability to interact with far-away objects
+- Once he stretches he cannot move
+- Cannot be crossed by Strong Guy
+```
 
-#### Gone Guy, where'd he go ?!
-* Sneaks past guards and cameras
-* Opens locked doors
+#### Gone Guy
+Where'd he go ?!
+```diff
++ Sneaks past guards
++ Opens locked doors
+```
 
-#### Wrong Guy, he's never right ..
-* Can only walk left
-* Unlimited steps
+#### Wrong Guy
+He's never right ..
+```diff
++ Unlimited steps
+- Can only turn left
+```
 
-#### Mini Gal, like a mini gun except its a small child
-* Crawls through vents
-* Hides under tables
-* Cant activate buttons
+#### Mini Gal
+Like a mini gun except its a small child
+```diff
++ Crawls through vents
++ Can hide under tables
+- Cant activate buttons
+```
 
-#### Makey Gal, she makes stuff !
-* Creates objects out of thin air
-* Limited movement
+#### Makey Gal
+She makes stuff !
+```diff
++ Creates objects out of thin air
+- Limited movement
+```
 
 ## Puzzle Elements
 #### Button
