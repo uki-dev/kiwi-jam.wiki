@@ -21,6 +21,10 @@ A puzzle game where you play as a group of children with wild imaginations who m
 * Sneaks past guards and cameras
 * Picks locked doors ?
 
+#### Make Gal, she makes stuff !
+* Creates obstacles out of thin air
+* Deconstructs junk ?
+
 ## Puzzle Elements
 #### Button
 * Removes obstacles when someone is standing on it
