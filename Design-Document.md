@@ -58,16 +58,22 @@ She makes stuff !
 #### Button
 * Removes obstacles when someone is standing on it
 
-#### Switches
+#### Switch
 * Like the button but only requires a single interaction
 
-#### Doors
+#### Door
 * An obstacle that can be opened via button, switch, or unlocked by Gone Guy
 
-#### Guards
+#### Guard
 * Patrols an area looking for bad students 
 * Can be blocked by obstacles or have their vision obscured
 
-#### Vents
+#### Pit
+* Holes into nothingness that Long Guy can bridge so that others can cross
+
+#### Trap
+* Dangerous traps that are triggered and must be avoided
+
+#### Vent
 * Passageways only accessible by Mini Gal
 
