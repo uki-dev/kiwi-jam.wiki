@@ -2,9 +2,11 @@
 A puzzle game where you play as a group of children with wild imaginations who must escape an **_evil_** school
 
 ## Controls
-1-9: Character selection
-W,A,S,D: Directional movement
-Enter: Interaction
+**1-9:** Character selection
+
+**WASD:** Directional movement
+
+**Enter:** Interaction
 
 ##  Characters
 #### Strong Guy, he's super tough !
